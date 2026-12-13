@@ -78,13 +78,16 @@ Python desktop app that reduced manual file-sorting time by ~85% and reclaimed ~
 
 ## Experience
 
-**AI Engineer · TarsLab Technologies Pvt Ltd** *(Dec 2024 – Present)*
+**AI Engineer · HitechWays Pvt Ltd** *(Sep 2026 – present)*
 Building AI-powered automation tools in a professional engineering environment.
 
-**Founder · Ascnd AI** *(Jan 2023 – Present)*
+**AI Engineer · TarsLab Technologies Pvt Ltd** *(Dec 2024 – Jun 2026)*
+Building AI-powered automation tools in a professional engineering environment.
+
+**Founder · Ascnd AI** *(Dec 2024 – Present)*
 Helping businesses grow by automating the work that slows them down.
 
-**Co-Organizer · GDGC MCET** *(Jan 2023 – Present)*
+**Organizer · GDGC MCET** *(Oct 2026 – Present)*
 Organizing tech events and helping students explore Google technologies and developer tools.
 
 **Google Gemini Student Ambassador · Google**
